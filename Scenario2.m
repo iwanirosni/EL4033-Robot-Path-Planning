@@ -170,7 +170,7 @@ for s = 1:numSeeds
     trainingTime = toc(trainingTimer);
     fprintf('Training completed in %.1f s | Training success: %.1f%%\n', trainingTime, mean(successHistory)*100);
     
-    % --- BAHAGIAN EVALUATION (BETULKAN ANIMASI DI SINI) ---
+    % --- BAHAGIAN EVALUATION
     evalTimer = tic;
     robotPosition = start;
     testVisited = false(mapSize, mapSize); testVisited(start(2), start(1)) = true;
