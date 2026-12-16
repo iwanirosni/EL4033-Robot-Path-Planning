@@ -79,7 +79,7 @@ for s = 1:numSeeds
     
     fprintf('Seed %d: Found=%d, PathLength=%d, Time=%.4fs\n', seeds(s), pathFound, pathLength, computationTime);
     
-    % ANIMASI HANYA UNTUK SEED PERTAMA (supaya tak makan masa)
+    % ANIMASI HANYA UNTUK SEED PERTAMA
     if s == 1 && pathFound
         figure;
         imagesc(map); colormap([1 1 1; 0 0 0]); axis equal tight; set(gca, 'YDir', 'normal'); hold on;
