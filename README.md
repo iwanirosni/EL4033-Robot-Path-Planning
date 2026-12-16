@@ -8,10 +8,10 @@ This repository contains the MATLAB source code, results, and trained models for
 - Toolboxes: Deep Learning Toolbox, Reinforcement Learning Toolbox
 
 ## How to Run
-1. Run `scenario1_astar_10.m` for A* 10% obstacles.
-2. Run `scenario2_dqn_10.m` for DQN 10% obstacles.
-3. Run `scenario3_astar_20.m` for A* 20% obstacles.
-4. Run `scenario4_dqn_20.m` for DQN 20% obstacles.
+1. Run `Scenario1.m` for A* 10% obstacles.
+2. Run `Scenario2.m` for DQN 10% obstacles.
+3. Run `Scenario3.m` for A* 20% obstacles.
+4. Run `Scenario4.m` for DQN 20% obstacles.
 5. Results are automatically saved as `.csv` files.
 
 ## File Structure
